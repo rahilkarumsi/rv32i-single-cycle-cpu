@@ -1,0 +1,10 @@
+# Icarus Verilog compiled outputs
+*_sim
+*.vvp
+a.out
+
+# Waveform dumps
+*.vcd
+*.fst
+
+.DS_Store
