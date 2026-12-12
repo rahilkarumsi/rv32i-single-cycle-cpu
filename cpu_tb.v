@@ -9,6 +9,7 @@ module cpu_tb;
     initial begin
         $dumpfile("cpu.vcd");
         $dumpvars(0, cpu_tb);
+        $dumpvars(0, uut.regfile_inst.registers[1], uut.regfile_inst.registers[2], uut.regfile_inst.registers[3], uut.regfile_inst.registers[5]);
 
         #12 reset = 0;
         #60;
