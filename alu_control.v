@@ -1,4 +1,4 @@
-`timescale 1ns/1ps
+`timescale 1ns/1ns
 module alu_control(
     input [1:0] alu_op,
     input [2:0] funct3,

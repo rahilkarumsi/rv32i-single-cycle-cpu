@@ -1,4 +1,4 @@
-`timescale 1ns/1ps
+`timescale 1ns/1ns
 module imem(
     input [31:0] pc,
     output [31:0] instr

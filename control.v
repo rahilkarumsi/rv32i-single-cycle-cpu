@@ -1,4 +1,4 @@
-`timescale 1ns/1ps
+`timescale 1ns/1ns
 module control(
     input [6:0] opcode,
     output reg reg_write,

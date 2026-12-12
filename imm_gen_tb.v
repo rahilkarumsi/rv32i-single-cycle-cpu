@@ -1,4 +1,4 @@
-`timescale 1ns/1ps
+`timescale 1ns/1ns
 module imm_gen_tb;
     reg [31:0] instr;
     wire [31:0] imm;

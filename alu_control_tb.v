@@ -1,4 +1,4 @@
-`timescale 1ns/1ps
+`timescale 1ns/1ns
 module alu_control_tb;
     reg [1:0] alu_op;
     reg [2:0] funct3;

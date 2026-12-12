@@ -1,4 +1,4 @@
-`timescale 1ns/1ps
+`timescale 1ns/1ns
 module alu(
     input [31:0] a,
     input [31:0] b,
