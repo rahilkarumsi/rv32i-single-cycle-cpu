@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module cpu_tb;
     reg clk = 0;
     reg reset = 1;

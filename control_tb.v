@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module control_tb;
     reg [6:0] opcode;
     wire reg_write, mem_read, mem_write, mem_to_reg, alu_src, branch, jump;

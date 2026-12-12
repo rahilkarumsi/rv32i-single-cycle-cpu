@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module imem_tb;
     reg [31:0] pc;
     wire [31:0] instr;

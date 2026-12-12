@@ -22,6 +22,7 @@ The test program:
 | 0x08    | `002081b3` | `add  x3, x1, x2`  | R-type ALU, both register reads |
 | 0x0C    | `0021a223` | `sw   x2, 4(x3)`   | S-type immediate, data memory write |
 | 0x10    | `0041a283` | `lw   x5, 4(x3)`   | Load path, memory-to-register writeback |
+| 0x14–0x20 | `00000013` | `nop` (`addi x0, x0, 0`) | Padding so fetches past the program stay defined |
 
 ## Architecture
 

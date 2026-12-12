@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module pc_reg_tb;
     reg clk = 0;
     reg reset = 1;

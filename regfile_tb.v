@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module regfile_tb;
     reg clk = 0;
     reg reg_write = 0;
